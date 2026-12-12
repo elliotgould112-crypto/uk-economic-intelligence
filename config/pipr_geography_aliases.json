@@ -1,0 +1,12 @@
+{
+    "Northern Ireland": {
+        "Belfast BRMA": "PIPR:NI_BRMA:01",
+        "Lough Neagh Lower BRMA": "PIPR:NI_BRMA:02",
+        "Lough Neagh Upper BRMA": "PIPR:NI_BRMA:03",
+        "North Northern Ireland BRMA": "PIPR:NI_BRMA:04",
+        "North West Northern Ireland BRMA": "PIPR:NI_BRMA:05",
+        "South East Northern Ireland BRMA": "PIPR:NI_BRMA:06",
+        "South Northern Ireland BRMA": "PIPR:NI_BRMA:07",
+        "South West Northern Ireland BRMA": "PIPR:NI_BRMA:08"
+    }
+}

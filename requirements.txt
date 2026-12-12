@@ -7,3 +7,5 @@ databricks-sdk
 databricks-sql-connector
 pytest
 ruff
+beautifulsoup4
+python-calamine

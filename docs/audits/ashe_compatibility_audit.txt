@@ -1,0 +1,651 @@
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+
+================================================================================
+ashe_table8_2015_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 415
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     56
+E07    201
+E08     36
+E09     33
+E10     27
+E11      6
+E13      2
+S12     32
+W06     22
+Name: count, dtype: int64[pyarrow]
+
+================================================================================
+ashe_table8_2016_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 431
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     56
+E07    201
+E08     36
+E09     33
+E10     27
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E12000001 North East
+E12000002 North West
+E12000003 Yorkshire and The Humber
+E12000004 East Midlands
+E12000005 West Midlands
+E12000006 East
+E12000007 London
+E12000008 South East
+E12000009 South West
+E92000001 England
+K02000001 United Kingdom
+K03000001 Great Britain
+K04000001 England and Wales
+N92000002 Northern Ireland
+S92000003 Scotland
+W92000004 Wales
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+E06000001 Hartlepool UA -> Hartlepool
+E06000002 Middlesbrough UA -> Middlesbrough
+E06000003 Redcar and Cleveland UA -> Redcar and Cleveland
+E06000004 Stockton-on-Tees UA -> Stockton-on-Tees
+E06000005 Darlington UA -> Darlington
+E06000006 Halton UA -> Halton
+E06000007 Warrington UA -> Warrington
+E06000008 Blackburn with Darwen UA -> Blackburn with Darwen
+E06000009 Blackpool UA -> Blackpool
+E06000010 Kingston upon Hull UA -> Kingston upon Hull
+E06000011 East Riding of Yorkshire UA -> East Riding of Yorkshire
+E06000012 North East Lincolnshire UA -> North East Lincolnshire
+E06000013 North Lincolnshire UA -> North Lincolnshire
+E06000014 York UA -> York
+E06000015 Derby UA -> Derby
+E06000016 Leicester UA -> Leicester
+E06000017 Rutland UA -> Rutland
+E06000018 Nottingham UA -> Nottingham
+E06000019 Herefordshire UA -> Herefordshire
+E06000020 Telford and Wrekin UA -> Telford and Wrekin
+E06000021 Stoke-on-Trent UA -> Stoke-on-Trent
+E06000022 Bath and North East Somerset UA -> Bath and North East Somerset
+E06000023 Bristol, City of UA -> Bristol, City of
+E06000024 North Somerset UA -> North Somerset
+E06000025 South Gloucestershire UA -> South Gloucestershire
+E06000026 Plymouth UA -> Plymouth
+E06000027 Torbay UA -> Torbay
+E06000028 Bournemouth UA -> Bournemouth
+E06000029 Poole UA -> Poole
+E06000030 Swindon UA -> Swindon
+E06000031 Peterborough UA -> Peterborough
+E06000032 Luton UA -> Luton
+E06000033 Southend-on-Sea UA -> Southend-on-Sea
+E06000034 Thurrock UA -> Thurrock
+E06000035 Medway UA -> Medway
+E06000036 Bracknell Forest UA -> Bracknell Forest
+E06000037 West Berkshire UA -> West Berkshire
+E06000038 Reading UA -> Reading
+E06000039 Slough UA -> Slough
+E06000040 Windsor and Maidenhead UA -> Windsor and Maidenhead
+E06000041 Wokingham UA -> Wokingham
+E06000042 Milton Keynes UA -> Milton Keynes
+E06000043 Brighton and Hove UA -> Brighton and Hove
+E06000044 Portsmouth UA -> Portsmouth
+E06000045 Southampton UA -> Southampton
+E06000046 Isle of Wight UA -> Isle of Wight
+E06000047 County Durham UA -> County Durham
+E06000049 Cheshire East UA -> Cheshire East
+E06000050 Cheshire West and Chester UA -> Cheshire West and Chester
+E06000051 Shropshire UA -> Shropshire
+E06000052 Cornwall UA -> Cornwall
+E06000053 Isles of Scilly UA -> Isles of Scilly
+E06000054 Wiltshire UA -> Wiltshire
+E06000055 Bedford UA -> Bedford
+E06000056 Central Bedfordshire UA -> Central Bedfordshire
+E06000057 Northumberland UA -> Northumberland
+E11000001 Greater Manchester MC -> Greater Manchester Met County
+E11000002 Merseyside MC -> Merseyside Met County
+E11000003 South Yorkshire MC -> South Yorkshire Met County
+E11000005 West Midlands MC -> West Midlands Met County
+E11000006 West Yorkshire MC -> West Yorkshire Met County
+E11000007 Tyne and Wear MC -> Tyne and Wear Met County
+S12000013 Eilean Siar -> Na h-Eileanan Siarr
+
+================================================================================
+ashe_table8_2017_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 431
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     56
+E07    201
+E08     36
+E09     33
+E10     27
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+E07000112   Shepway ->   Folkestone and Hythe
+S12000013 Na h-Eileanan Siarr -> Na h-Eileanan Siar
+
+================================================================================
+ashe_table8_2018_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 421
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     56
+E07    192
+E08     36
+E09     33
+E10     26
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E06000058 Bournemouth, Christchurch and Poole
+E06000059 Dorset
+E07000244   East Suffolk
+E07000245   West Suffolk
+E07000246   Somerset West and Taunton
+S12000049 Glasgow City
+S12000050 North Lanarkshire
+
+--- REMOVED GEOGRAPHICAL CODES ---
+E06000028 Bournemouth
+E06000029 Poole
+E07000048   Christchurch
+E07000049   East Dorset
+E07000050   North Dorset
+E07000051   Purbeck
+E07000052   West Dorset
+E07000053   Weymouth and Portland
+E07000190   Taunton Deane
+E07000191   West Somerset
+E07000201   Forest Heath
+E07000204   St Edmundsbury
+E07000205   Suffolk Coastal
+E07000206   Waveney
+E10000009 Dorset
+S12000044 North Lanarkshire
+S12000046 Glasgow City
+
+--- RENAMED GEOGRAPHIES ---
+W92000004 Wales  -> Wales
+
+================================================================================
+ashe_table8_2019_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 417
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     57
+E07    188
+E08     36
+E09     33
+E10     25
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E06000060 Buckinghamshire
+
+--- REMOVED GEOGRAPHICAL CODES ---
+E07000004   Aylesbury Vale
+E07000005   Chiltern
+E07000006   South Bucks
+E07000007   Wycombe
+E10000002 Buckinghamshire
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+ashe_table8_2020_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 411
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     59
+E07    181
+E08     36
+E09     33
+E10     24
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E06000061 North Northamptonshire UA
+E06000062 West Northamptonshire UA
+S12000047 Fife
+S12000048 Perth and Kinross
+
+--- REMOVED GEOGRAPHICAL CODES ---
+E07000150   Corby
+E07000151   Daventry
+E07000152   East Northamptonshire
+E07000153   Kettering
+E07000154   Northampton
+E07000155   South Northamptonshire
+E07000156   Wellingborough
+E10000021 Northamptonshire
+S12000015 Fife
+S12000024 Perth and Kinross
+
+--- RENAMED GEOGRAPHIES ---
+E06000001 Hartlepool  -> Hartlepool UA
+E06000002 Middlesbrough  -> Middlesbrough UA
+E06000003 Redcar and Cleveland  -> Redcar and Cleveland UA
+E06000004 Stockton-on-Tees  -> Stockton-on-Tees UA
+E06000005 Darlington  -> Darlington UA
+E06000006 Halton  -> Halton UA
+E06000007 Warrington  -> Warrington UA
+E06000008 Blackburn with Darwen  -> Blackburn with Darwen UA
+E06000009 Blackpool  -> Blackpool UA
+E06000010 Kingston upon Hull  -> Kingston upon Hull UA
+E06000011 East Riding of Yorkshire  -> East Riding of Yorkshire UAscripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+scripts/audit_ashe.py:31: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  return pd.read_excel(
+
+E06000012 North East Lincolnshire  -> North East Lincolnshire UA
+E06000013 North Lincolnshire  -> North Lincolnshire UA
+E06000014 York  -> York UA
+E06000015 Derby  -> Derby UA
+E06000016 Leicester  -> Leicester UA
+E06000017 Rutland  -> Rutland UA
+E06000018 Nottingham  -> Nottingham UA
+E06000019 Herefordshire  -> Herefordshire UA
+E06000020 Telford and Wrekin  -> Telford and Wrekin UA
+E06000021 Stoke-on-Trent  -> Stoke-on-Trent UA
+E06000022 Bath and North East Somerset  -> Bath and North East Somerset UA
+E06000023 Bristol, City of  -> Bristol, City of UA
+E06000024 North Somerset  -> North Somerset UA
+E06000025 South Gloucestershire  -> South Gloucestershire UA
+E06000026 Plymouth  -> Plymouth UA
+E06000027 Torbay  -> Torbay UA
+E06000030 Swindon  -> Swindon UA
+E06000031 Peterborough  -> Peterborough UA
+E06000032 Luton  -> Luton UA
+E06000033 Southend-on-Sea  -> Southend-on-Sea UA
+E06000034 Thurrock  -> Thurrock UA
+E06000035 Medway  -> Medway UA
+E06000036 Bracknell Forest  -> Bracknell Forest UA
+E06000037 West Berkshire  -> West Berkshire UA
+E06000038 Reading  -> Reading UA
+E06000039 Slough  -> Slough UA
+E06000040 Windsor and Maidenhead  -> Windsor and Maidenhead UA
+E06000042 Milton Keynes  -> Milton Keynes UA
+E06000043 Brighton and Hove  -> Brighton and Hove UA
+E06000044 Portsmouth  -> Portsmouth UA
+E06000045 Southampton  -> Southampton UA
+E06000046 Isle of Wight  -> Isle of Wight UA
+E06000047 County Durham  -> County Durham UA
+E06000049 Cheshire East  -> Cheshire East UA
+E06000051 Shropshire  -> Shropshire UA
+E06000052 Cornwall  -> Cornwall UA
+E06000054 Wiltshire  -> Wiltshire UA
+E06000055 Bedford  -> Bedford UA
+E06000056 Central Bedfordshire  -> Central Bedfordshire UA
+E06000057 Northumberland  -> Northumberland UA
+E06000058 Bournemouth, Christchurch and Poole -> Bournemouth, Christchurch and Poole UA
+E06000059 Dorset -> Dorset UA
+E06000060 Buckinghamshire -> Buckinghamshire UA
+
+================================================================================
+ashe_table8_2021_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 411
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     59
+E07    181
+E08     36
+E09     33
+E10     24
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+ashe_table8_2022_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 395
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     63
+E07    164
+E08     36
+E09     33
+E10     21
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E06000063 Cumberland UA
+E06000064 Westmorland and Furness UA
+E06000065 North Yorkshire UA
+E06000066 Somerset UA
+
+--- REMOVED GEOGRAPHICAL CODES ---
+E07000026   Allerdale
+E07000027   Barrow-in-Furness
+E07000028   Carlisle
+E07000029   Copeland
+E07000030   Eden
+E07000031   South Lakeland
+E07000163   Craven
+E07000164   Hambleton
+E07000165   Harrogate
+E07000166   Richmondshire
+E07000167   Ryedale
+E07000168   Scarborough
+E07000169   Selby
+E07000187   Mendip
+E07000188   Sedgemoor
+E07000189   South Somerset
+E07000246   Somerset West and Taunton
+E10000006 Cumbria
+E10000023 North Yorkshire
+E10000027 Somerset
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+ashe_table8_2023_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 395
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     63
+E07    164
+E08     36
+E09     33
+E10     21
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+E06000041 Wokingham  -> Wokingham UA
+E06000050 Cheshire West and Chester  -> Cheshire West and Chester UA
+
+================================================================================
+ashe_table8_2024_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 395
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     63
+E07    164
+E08     36
+E09     33
+E10     21
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+E08000038   Barnsley
+E08000039   Sheffield
+
+--- REMOVED GEOGRAPHICAL CODES ---
+E08000016   Barnsley
+E08000019   Sheffield
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+ashe_table8_2025_revised.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 395
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     63
+E07    164
+E08     36
+E09     33
+E10     21
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+ashe_table8_2026_provisional.zip
+Table 8.7a: ENGINE PARITY PASSED
+Table 8.7b: ENGINE PARITY PASSED
+Geographical records: 395
+
+--- GEOGRAPHICAL PREFIX COUNTS ---
+1
+E06     63
+E07    164
+E08     36
+E09     33
+E10     21
+E11      6
+E12      9
+E13      2
+E92      1
+K02      1
+K03      1
+K04      1
+N92      1
+S12     32
+S92      1
+W06     22
+W92      1
+Name: count, dtype: int64[pyarrow]
+
+--- ADDED GEOGRAPHICAL CODES ---
+
+--- REMOVED GEOGRAPHICAL CODES ---
+
+--- RENAMED GEOGRAPHIES ---
+
+================================================================================
+FINAL SUMMARY
+Geography-year records: 4912
+Distinct geographical codes: 449
+
+Records by year:
+year
+2015    415
+2016    431
+2017    431
+2018    421
+2019    417
+2020    411
+2021    411
+2022    395
+2023    395
+2024    395
+2025    395
+2026    395
+dtype: int64
+
+Codes present in all audited years:
+362
+
+Failed editions: []
+ALL ENGINE COMPARISONS PASSED

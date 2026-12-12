@@ -1,0 +1,60 @@
+{
+    "house_prices": {
+        "publisher": "HM Land Registry",
+        "collection_url": "https://www.gov.uk/government/collections/uk-house-price-index-reports",
+        "frequency": "monthly",
+        "format": "csv"
+    },
+    "earnings": {
+        "publisher": "Office for National Statistics",
+        "dataset_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofresidencebylocalauthorityashetable8",
+        "frequency": "annual",
+        "format": "zip",
+        "start_year": 2015
+    },
+    "rental_prices": {
+        "publisher": "Office for National Statistics",
+        "dataset_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
+        "frequency": "monthly",
+        "format": "xlsx"
+    },
+    "interest_rates": {
+        "publisher": "Bank of England",
+        "endpoint": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp",
+        "series_code": "IUMABEDR",
+        "start_date": "2015-01-01",
+        "frequency": "monthly",
+        "format": "csv"
+    },
+    "geography": {
+        "publisher": "Office for National Statistics",
+        "dataset": "Code History Database",
+        "collection_url": "https://www.ons.gov.uk/methodology/geography/geographicalproducts/namescodesandlookups/codehistorydatabasechd",
+        "portal_url": "https://geoportal.statistics.gov.uk/",
+        "preferred_format": "csv",
+        "catalogue_search_url": "https://www.arcgis.com/sharing/rest/search",
+        "catalogue_items_url": "https://www.arcgis.com/sharing/rest/content/items",
+        "organisation_id": "ESMARspQHYMw9BZ9",
+        "publisher_account": "ONSGeography_data",
+        "products": {
+            "code_history_database": {
+                "title": "Code History Database",
+                "product_tag": "PRD_CHD",
+                "type": "CSV Collection"
+            },
+            "register_of_geographic_codes": {
+                "title": "Register of Geographic Codes",
+                "product_tag": "PRD_RGC",
+                "type": "CSV Collection"
+            }
+        }
+    },
+    "housing_affordability": {
+        "publisher": "Office for National Statistics",
+        "dataset_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/ratioofhousepricetoresidencebasedearningslowerquartileandmedian",
+        "frequency": "annual",
+        "format": "xlsx",
+        "earnings_basis": "residence",
+        "start_year": 2015
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "united kingdom": "K02000001",
+    "great britain": "K03000001",
+    "england and wales": "K04000001",
+    "england": "E92000001",
+    "north east": "E12000001",
+    "north west": "E12000002",
+    "yorkshire and the humber": "E12000003",
+    "east midlands": "E12000004",
+    "west midlands": "E12000005",
+    "east": "E12000006",
+    "east of england": "E12000006",
+    "london": "E12000007",
+    "south east": "E12000008",
+    "south west": "E12000009",
+    "wales": "W92000004",
+    "scotland": "S92000003",
+    "northern ireland": "N92000002",
+    "wales / cymru": "W92000004"
+}
