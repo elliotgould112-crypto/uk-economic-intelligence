@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Credentials
+.env
+.env.*
+!.env.example
+.databrickscfg
+profiles.yml
+*.pem
+*.key
+
+# Virtual environment
+.venv/
+
+# Local raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# dbt generated files
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# IDE and operating system
+.vscode/
+.DS_Store
+
+# Logs
+*.log

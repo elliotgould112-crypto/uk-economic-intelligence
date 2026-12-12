@@ -1,0 +1,9 @@
+pandas
+requests
+python-dotenv
+openpyxl
+pyarrow
+databricks-sdk
+databricks-sql-connector
+pytest
+ruff
